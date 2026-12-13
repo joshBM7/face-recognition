@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Generated comparison outputs
+resultat_interface/
+resultat.jpg
